@@ -1,0 +1,4 @@
+.yrd-research-news ul { list-style: none; padding-inline-start: 0; }
+.yrd-research-news li { border-block-start: 1px solid currentColor; padding-block: 1rem; }
+.yrd-research-news h3, .yrd-research-news p { margin-block: 0 .5rem; }
+.yrd-research-news a { text-decoration: underline; overflow-wrap: anywhere; }
